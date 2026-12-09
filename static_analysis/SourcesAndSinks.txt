@@ -1,0 +1,973 @@
+%--------------SOURCE--------------%
+
+% --- android.accounts.AccountManager ---
+<android.accounts.AccountManager: android.accounts.Account[] getAccounts()> -> _SOURCE_
+<android.accounts.AccountManager: java.lang.String getPassword(android.accounts.Account)> -> _SOURCE_
+<android.accounts.AccountManager: java.lang.String getPreviousName(android.accounts.Account)> -> _SOURCE_
+<android.accounts.AccountManager: java.lang.String getUserData(android.accounts.Account, java.lang.String)> -> _SOURCE_
+
+% --- android.adservices.appsetid.AppSetId ---
+<android.adservices.appsetid.AppSetId: java.lang.String getId()>
+
+% --- android.adservices.ondevicepersonalization.UserData ---
+<android.adservices.ondevicepersonalization.UserData: android.net.NetworkCapabilities getNetworkCapabilities()>
+<android.adservices.ondevicepersonalization.UserData: int getBatteryPercentage()>
+<android.adservices.ondevicepersonalization.UserData: int getDataNetworkType()>
+<android.adservices.ondevicepersonalization.UserData: java.lang.String getCarrier()>
+<android.adservices.ondevicepersonalization.UserData: java.time.Duration getTimezoneUtcOffset()>
+<android.adservices.ondevicepersonalization.UserData: java.util.Map getAppInfos()>
+<android.adservices.ondevicepersonalization.UserData: long getAvailableStorageBytes()>
+
+% --- android.adservices.topics.Topic ---
+<android.adservices.topics.Topic: int getTopicId()>
+<android.adservices.topics.Topic: long getModelVersion()>
+<android.adservices.topics.Topic: long getTaxonomyVersion()>
+
+% --- android.app.ActivityManager ---
+<android.app.ActivityManager: android.content.pm.ConfigurationInfo getDeviceConfigurationInfo()> -> _SOURCE_
+
+% --- android.app.ActivityManager$MemoryInfo ---
+<android.app.ActivityManager$MemoryInfo: long availMem> -> _SOURCE_
+<android.app.ActivityManager$MemoryInfo: long lowMemory> -> _SOURCE_
+<android.app.ActivityManager$MemoryInfo: long totalMem> -> _SOURCE_
+
+% --- android.app.KeyguardManager ---
+<android.app.KeyguardManager: boolean isDeviceSecure()> -> _SOURCE_
+<android.app.KeyguardManager: boolean isKeyguardSecure()> -> _SOURCE_
+
+% --- android.app.admin.DevicePolicyManager ---
+<android.app.admin.DevicePolicyManager: int getStorageEncryptionStatus()> -> _SOURCE_
+<android.app.admin.DevicePolicyManager: java.lang.String getDeviceOwner()> -> _SOURCE_
+<android.app.admin.DevicePolicyManager: java.lang.String getDeviceOwnerName()> -> _SOURCE_
+<android.app.admin.DevicePolicyManager: java.lang.String getEnrollmentSpecificId()> -> _SOURCE_
+<android.app.admin.DevicePolicyManager: java.lang.String getWifiMacAddress(android.content.ComponentName)> -> _SOURCE_
+
+% --- android.app.usage.ConfigurationStats ---
+<android.app.usage.ConfigurationStats: android.content.res.Configuration getConfiguration()> -> _SOURCE_
+
+% --- android.app.usage.UsageEvents$Event ---
+<android.app.usage.UsageEvents$Event: android.content.res.Configuration getConfiguration()> -> _SOURCE_
+
+% --- android.appwidget.AppWidgetManager ---
+<android.appwidget.AppWidgetManager: java.util.List getInstalledProviders()> -> _SOURCE_
+
+% --- android.bluetooth.BluetoothAdapter ---
+<android.bluetooth.BluetoothAdapter: java.lang.String getAddress()> -> _SOURCE_
+<android.bluetooth.BluetoothAdapter: java.lang.String getName()> -> _SOURCE_
+<android.bluetooth.BluetoothAdapter: java.util.Set getBondedDevices()> -> _SOURCE_
+
+% --- android.bluetooth.BluetoothDevice ---
+<android.bluetooth.BluetoothDevice: java.lang.String getAddress()> -> _SOURCE_
+<android.bluetooth.BluetoothDevice: java.lang.String getName()> -> _SOURCE_
+
+% --- android.content.Context ---
+<android.content.Context: java.lang.String getPackageCodePath()> -> _SOURCE_
+<android.content.Context: java.lang.String getPackageName()> -> _SOURCE_
+<android.content.Context: java.lang.String getPackageResourcePath()> -> _SOURCE_
+
+% --- android.content.pm.ApplicationInfo ---
+<android.content.pm.ApplicationInfo: java.lang.String sourceDir> -> _SOURCE_
+
+% --- android.content.pm.ConfigurationInfo ---
+<android.content.pm.ConfigurationInfo: java.lang.String getGlEsVersion()> -> _SOURCE_
+
+% --- android.content.pm.PackageInfo ---
+<android.content.pm.PackageInfo: android.content.pm.Signature[] signatures> -> _SOURCE_
+<android.content.pm.PackageInfo: int versionCode> -> _SOURCE_
+<android.content.pm.PackageInfo: java.lang.String versionName> -> _SOURCE_
+<android.content.pm.PackageInfo: long firstInstallTime> -> _SOURCE_
+<android.content.pm.PackageInfo: long lastUpdateTime> -> _SOURCE_
+
+% --- android.content.pm.PackageManager ---
+<android.content.pm.PackageManager: android.content.pm.ApplicationInfo getApplicationInfo(java.lang.String,int)> -> _SOURCE_
+<android.content.pm.PackageManager: android.content.pm.FeatureInfo[] getSystemAvailableFeatures()> -> _SOURCE_
+<android.content.pm.PackageManager: android.content.pm.PackageInfo getPackageInfo(java.lang.String,int)> -> _SOURCE_
+<android.content.pm.PackageManager: android.content.pm.ResolveInfo resolveActivity(android.content.Intent,int)> -> _SOURCE_
+<android.content.pm.PackageManager: java.lang.String getInstallerPackageName(java.lang.String)> -> _SOURCE_
+<android.content.pm.PackageManager: java.lang.String[] getSystemSharedLibraryNames()> -> _SOURCE_
+<android.content.pm.PackageManager: java.util.List getInstalledApplications(android.content.pm.PackageManager.ApplicationInfoFlags)> -> _SOURCE_
+<android.content.pm.PackageManager: java.util.List getInstalledApplications(int)> -> _SOURCE_
+<android.content.pm.PackageManager: java.util.List getInstalledModules(int)> -> _SOURCE_
+<android.content.pm.PackageManager: java.util.List getInstalledPackages(android.content.pm.PackageManager.PackageInfoFlags)> -> _SOURCE_
+<android.content.pm.PackageManager: java.util.List getInstalledPackages(int)> -> _SOURCE_
+
+% --- android.content.pm.Signature ---
+<android.content.pm.Signature: byte[] toByteArray()> -> _SOURCE_
+
+% --- android.content.res.AssetManager ---
+<android.content.res.AssetManager: java.lang.String getLocales()> -> _SOURCE_
+<android.content.res.AssetManager: java.lang.String[] getLocales()>  ->  _SOURCE_
+
+% --- android.content.res.Configuration ---
+<android.content.res.Configuration: android.os.LocaleList getLocales()> -> _SOURCE_
+<android.content.res.Configuration: boolean isScreenHdr()> -> _SOURCE_
+<android.content.res.Configuration: boolean isScreenRound()> -> _SOURCE_
+<android.content.res.Configuration: boolean isScreenWideColorGamut()> -> _SOURCE_
+<android.content.res.Configuration: int densityDpi> -> _SOURCE_
+<android.content.res.Configuration: int keyboardHidden> -> _SOURCE_
+<android.content.res.Configuration: int navigationHidden> -> _SOURCE_
+<android.content.res.Configuration: int orientation> -> _SOURCE_
+<android.content.res.Configuration: int screenHeightDp> -> _SOURCE_
+<android.content.res.Configuration: int screenLayout> -> _SOURCE_
+<android.content.res.Configuration: int screenWidthDp> -> _SOURCE_
+<android.content.res.Configuration: int smallestScreenWidthDp> -> _SOURCE_
+<android.content.res.Configuration: int touchscreen> -> _SOURCE_
+<android.content.res.Configuration: int uiMode> -> _SOURCE_
+<android.content.res.Configuration: java.util.Locale locale> -> _SOURCE_
+
+% --- android.content.res.Resources ---
+<android.content.res.Resources: android.util.DisplayMetrics getDisplayMetrics()> -> _SOURCE_
+
+% --- android.drm.DrmManagerClient ---
+<android.drm.DrmManagerClient: java.util.Collection getAvailableDrmSupportInfo()> -> _SOURCE_
+
+% --- android.graphics.Canvas ---
+<android.graphics.Canvas: int getDensity()> -> _SOURCE_
+<android.graphics.Canvas: int getHeight()> -> _SOURCE_
+<android.graphics.Canvas: int getMaximumBitmapHeight()> -> _SOURCE_
+<android.graphics.Canvas: int getMaximumBitmapWidth()> -> _SOURCE_
+<android.graphics.Canvas: int getWidth()> -> _SOURCE_
+
+% --- android.graphics.Point ---
+<android.graphics.Point: int x> -> _SOURCE_
+<android.graphics.Point: int y> -> _SOURCE_
+
+% --- android.graphics.RenderNode ---
+<android.graphics.RenderNode: int getAmbientShadowColor()> -> _SOURCE_
+
+% --- android.graphics.fonts.SystemFonts ---
+<android.graphics.fonts.SystemFonts: java.util.Set getAvailableFonts()> -> _SOURCE_
+
+% --- android.hardware.Camera ---
+<android.hardware.Camera: android.hardware.Camera$Parameters getParameters()> -> _SOURCE_
+<android.hardware.Camera: int getNumberOfCameras()> -> _SOURCE_
+<android.hardware.Camera: void getCameraInfo(int,android.hardware.Camera$CameraInfo)> -> _SOURCE_
+
+% --- android.hardware.Camera$Parameters ---
+<android.hardware.Camera$Parameters: boolean isVideoStabilizationSupported()> -> _SOURCE_
+<android.hardware.Camera$Parameters: float getFocalLength()> -> _SOURCE_
+<android.hardware.Camera$Parameters: float getHorizontalViewAngle()> -> _SOURCE_
+<android.hardware.Camera$Parameters: float getVerticalViewAngle()> -> _SOURCE_
+<android.hardware.Camera$Parameters: int getMaxNumDetectedFaces()> -> _SOURCE_
+<android.hardware.Camera$Parameters: int getMaxNumFocusAreas()> -> _SOURCE_
+<android.hardware.Camera$Parameters: int getMaxNumMeteringAreas()> -> _SOURCE_
+<android.hardware.Camera$Parameters: int getMaxZoom()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedAntibanding()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedColorEffects()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedFlashModes()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedFocusModes()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedJpegThumbnailSizes()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedPictureFormats()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedPictureSizes()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedPreviewFormats()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedPreviewFpsRange()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedPreviewSizes()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedSceneModes()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedVideoSizes()> -> _SOURCE_
+<android.hardware.Camera$Parameters: java.util.List getSupportedWhiteBalance()> -> _SOURCE_
+
+% --- android.hardware.Sensor ---
+<android.hardware.Sensor: float getMaximumRange()> -> _SOURCE_
+<android.hardware.Sensor: float getResolution()> -> _SOURCE_
+<android.hardware.Sensor: int getId()> -> _SOURCE_
+<android.hardware.Sensor: int getMinDelay()> -> _SOURCE_
+<android.hardware.Sensor: int getType()> -> _SOURCE_
+<android.hardware.Sensor: int getVersion()> -> _SOURCE_
+<android.hardware.Sensor: java.lang.String getName()> -> _SOURCE_
+<android.hardware.Sensor: java.lang.String getStringType()> -> _SOURCE_
+<android.hardware.Sensor: java.lang.String getVendor()> -> _SOURCE_
+
+% --- android.hardware.SensorEvent ---
+<android.hardware.SensorEvent: float[] values> -> _SOURCE_
+
+% --- android.hardware.SensorManager ---
+<android.hardware.SensorManager: android.hardware.Sensor getDefaultSensor(int)> -> _SOURCE_
+<android.hardware.SensorManager: android.hardware.Sensor getDefaultSensor(int,boolean)> -> _SOURCE_
+<android.hardware.SensorManager: boolean isDynamicSensorDiscoverySupported()> -> _SOURCE_
+<android.hardware.SensorManager: float getAltitude(float,float)> -> _SOURCE_
+<android.hardware.SensorManager: int getSensors()> -> _SOURCE_
+<android.hardware.SensorManager: java.util.List getDynamicSensorList(int)> -> _SOURCE_
+<android.hardware.SensorManager: java.util.List getSensorList(int)> -> _SOURCE_
+
+% --- android.hardware.camera2.CameraCharacteristics ---
+<android.hardware.camera2.CameraCharacteristics: android.hardware.camera2.CameraCharacteristics$Key get(android.hardware.camera2.CameraCharacteristics$Key)> -> _SOURCE_
+<android.hardware.camera2.CameraCharacteristics: java.util.Set getPhysicalCameraIds()> -> _SOURCE_
+
+% --- android.hardware.camera2.CameraDevice ---
+<android.hardware.camera2.CameraDevice: java.lang.String getId()> -> _SOURCE_
+
+% --- android.hardware.camera2.CameraManager ---
+<android.hardware.camera2.CameraManager: java.lang.String getCameraIdList()> -> _SOURCE_
+<android.hardware.camera2.CameraManager: java.lang.String[] getCameraIdList()> -> _SOURCE_
+<android.hardware.camera2.CameraManager: java.util.Set getConcurrentCameraIds()> -> _SOURCE_
+
+% --- android.hardware.camera2.params.MultiResolutionStreamInfo ---
+
+% --- android.hardware.display.DeviceProductInfo ---
+<android.hardware.display.DeviceProductInfo: int getConnectionToSinkType()> -> _SOURCE_
+<android.hardware.display.DeviceProductInfo: int getManufactureWeek()> -> _SOURCE_
+<android.hardware.display.DeviceProductInfo: int getManufactureYear()> -> _SOURCE_
+<android.hardware.display.DeviceProductInfo: int getModelYear()> -> _SOURCE_
+<android.hardware.display.DeviceProductInfo: java.lang.String getManufacturerPnpId()> -> _SOURCE_
+<android.hardware.display.DeviceProductInfo: java.lang.String getName()> -> _SOURCE_
+<android.hardware.display.DeviceProductInfo: java.lang.String getProductId()> -> _SOURCE_
+
+% --- android.hardware.fingerprint.FingerprintManager ---
+<android.hardware.fingerprint.FingerprintManager: boolean hasEnrolledFingerprints()> -> _SOURCE_
+<android.hardware.fingerprint.FingerprintManager: boolean isHardwareDetected()> -> _SOURCE_
+<android.hardware.fingerprint.FingerprintManager: int getEnrolledFingerprints()> -> _SOURCE_
+
+% --- android.hardware.input.InputManager ---
+<android.hardware.input.InputManager: android.view.InputDevice getInputDevice(int)> -> _SOURCE_
+<android.hardware.input.InputManager: int[] getInputDeviceIds()> -> _SOURCE_
+
+% --- android.hardware.usb.UsbAccessory ---
+<android.hardware.usb.UsbAccessory: java.lang.String getSerial()> -> _SOURCE_
+
+% --- android.hardware.usb.UsbDevice ---
+<android.hardware.usb.UsbDevice: int getDeviceId()> -> _SOURCE_
+<android.hardware.usb.UsbDevice: java.lang.String getDeviceName()> -> _SOURCE_
+<android.hardware.usb.UsbDevice: java.lang.String getDeviceName(int)> -> _SOURCE_
+<android.hardware.usb.UsbDevice: java.lang.String getManufacturerName()> -> _SOURCE_
+<android.hardware.usb.UsbDevice: java.lang.String getProductName()> -> _SOURCE_
+<android.hardware.usb.UsbDevice: java.lang.String getSerialNumber()> -> _SOURCE_
+<android.hardware.usb.UsbDevice: java.lang.String getVersion()> -> _SOURCE_
+
+% --- android.hardware.usb.UsbDeviceConnection ---
+<android.hardware.usb.UsbDeviceConnection: byte[] getRawDescriptors()> -> _SOURCE_
+<android.hardware.usb.UsbDeviceConnection: java.lang.String getSerial()> -> _SOURCE_
+
+% --- android.location.Location ---
+<android.location.Location: double getAltitude()> -> _SOURCE_
+<android.location.Location: double getLatitude()> -> _SOURCE_
+<android.location.Location: double getLongitude()> -> _SOURCE_
+<android.location.Location: float getAccuracy()> -> _SOURCE_
+<android.location.Location: float getBearing()> -> _SOURCE_
+
+% --- android.location.LocationManager ---
+<android.location.LocationManager: int getGnssYearOfHardware()> -> _SOURCE_
+<android.location.LocationManager: java.lang.String getGnssHardwareModelName()> -> _SOURCE_
+
+% --- android.media.AudioManager ---
+<android.media.AudioManager: int getMode()> -> _SOURCE_
+<android.media.AudioManager: int getRingerMode()> -> _SOURCE_
+<android.media.AudioManager: int getStreamMaxVolume(int)> -> _SOURCE_
+<android.media.AudioManager: int getStreamMinVolume(int)> -> _SOURCE_
+<android.media.AudioManager: int getStreamVolume(int)> -> _SOURCE_
+
+% --- android.media.MediaCodecList ---
+<android.media.MediaCodecList: android.media.MediaCodecInfo getCodecInfoAt(int)> -> _SOURCE_
+<android.media.MediaCodecList: int getCodecCount()> -> _SOURCE_
+
+% --- android.media.MediaDrm ---
+<android.media.MediaDrm: byte[] getPropertyByteArray(java.lang.String)> -> _SOURCE_
+<android.media.MediaDrm: java.lang.String getPropertyString(java.lang.String)> -> _SOURCE_
+
+% --- android.media.MediaRecorder ---
+<android.media.MediaRecorder: int getAudioSourceMax()> -> _SOURCE_
+<android.media.MediaRecorder: java.util.List getActiveMicrophones()> -> _SOURCE_
+
+% --- android.media.RingtoneManager ---
+<android.media.RingtoneManager: android.media.Ringtone getRingtone(android.content.Context, android.net.Uri)> -> _SOURCE_
+<android.media.RingtoneManager: android.media.Ringtone getRingtone(int)> -> _SOURCE_
+<android.media.RingtoneManager: android.net.Uri getActualDefaultRingtoneUri(android.content.Context, int)> -> _SOURCE_
+<android.media.RingtoneManager: android.net.Uri getRingtoneUri(int)> -> _SOURCE_
+<android.media.RingtoneManager: int getRingtonePosition(android.net.Uri)> -> _SOURCE_
+
+% --- android.net.ConnectivityManager ---
+<android.net.ConnectivityManager: android.net.LinkProperties getLinkProperties(android.net.Network)> -> _SOURCE_
+<android.net.ConnectivityManager: android.net.NetworkCapabilities getNetworkCapabilities(android.net.Network)> -> _SOURCE_
+<android.net.ConnectivityManager: android.net.NetworkInfo getActiveNetworkInfo()> -> _SOURCE_
+<android.net.ConnectivityManager: android.net.NetworkInfo getNetworkInfo(android.net.Network)> -> _SOURCE_
+<android.net.ConnectivityManager: android.net.Network[] getAllNetworks()> -> _SOURCE_
+
+% --- android.net.Network ---
+<android.net.Network: java.net.InetAddress[] getAllByName(java.lang.String)> -> _SOURCE_
+
+% --- android.net.NetworkCapabilities ---
+<android.net.NetworkCapabilities: boolean hasCapability(int)> -> _SOURCE_
+<android.net.NetworkCapabilities: boolean hasTransport(int)> -> _SOURCE_
+
+% --- android.net.NetworkInfo ---
+<android.net.NetworkInfo: boolean isAvailable()> -> _SOURCE_
+<android.net.NetworkInfo: boolean isConnected()> -> _SOURCE_
+<android.net.NetworkInfo: boolean isConnectedOrConnecting()> -> _SOURCE_
+<android.net.NetworkInfo: boolean isFailover()> -> _SOURCE_
+<android.net.NetworkInfo: boolean isRoaming()> -> _SOURCE_
+<android.net.NetworkInfo: int getSubtype()> -> _SOURCE_
+<android.net.NetworkInfo: int getType()> -> _SOURCE_
+<android.net.NetworkInfo: java.lang.String getExtraInfo()> -> _SOURCE_
+<android.net.NetworkInfo: java.lang.String getReason()> -> _SOURCE_
+<android.net.NetworkInfo: java.lang.String getSubtypeName()> -> _SOURCE_
+<android.net.NetworkInfo: java.lang.String getTypeName()> -> _SOURCE_
+
+% --- android.net.NetworkInterface ---
+<android.net.NetworkInterface: byte[] getHardwareAddress()> -> _SOURCE_
+
+% --- android.net.TelephonyNetworkSpecifier ---
+<android.net.TelephonyNetworkSpecifier: int getSubscriptionId()> -> _SOURCE_
+
+% --- android.net.http.HttpEngine.Builder ---
+<android.net.http.HttpEngine.Builder: java.lang.String getDefaultUserAgent()> -> _SOURCE_
+
+% --- android.net.nsd.DiscoveryRequest ---
+<android.net.nsd.DiscoveryRequest: android.net.Network getNetwork()> -> _SOURCE_
+
+% --- android.net.nsd.NsdServiceInfo ---
+<android.net.nsd.NsdServiceInfo: android.net.Network getNetwork()> -> _SOURCE_
+<android.net.nsd.NsdServiceInfo: java.lang.String getHostname()> -> _SOURCE_
+<android.net.nsd.NsdServiceInfo: java.util.List getHostAddresses()> -> _SOURCE_
+
+% --- android.net.wifi.MloLink ---
+<android.net.wifi.MloLink: android.net.MacAddress getApMacAddress()> -> _SOURCE_
+<android.net.wifi.MloLink: android.net.MacAddress getStaMacAddress()> -> _SOURCE_
+
+% --- android.net.wifi.ScanResult ---
+<android.net.wifi.ScanResult: android.net.MacAddress getApMldMacAddress()> -> _SOURCE_
+<android.net.wifi.ScanResult: android.net.wifi.SecurityParams getSecurityParams(int)> -> _SOURCE_
+<android.net.wifi.ScanResult: android.net.wifi.WifiSsid getWifiSsid()> -> _SOURCE_
+<android.net.wifi.ScanResult: boolean is80211mcResponder()> -> _SOURCE_
+<android.net.wifi.ScanResult: boolean isPasspointNetwork()> -> _SOURCE_
+<android.net.wifi.ScanResult: int band> -> _SOURCE_
+<android.net.wifi.ScanResult: int centerFreq0> -> _SOURCE_
+<android.net.wifi.ScanResult: int centerFreq1> -> _SOURCE_
+<android.net.wifi.ScanResult: int channelWidth> -> _SOURCE_
+<android.net.wifi.ScanResult: int frequency> -> _SOURCE_
+<android.net.wifi.ScanResult: int level> -> _SOURCE_
+<android.net.wifi.ScanResult: java.lang.String BSSID> -> _SOURCE_
+<android.net.wifi.ScanResult: java.lang.String SSID> -> _SOURCE_
+<android.net.wifi.ScanResult: java.lang.String capabilities> -> _SOURCE_
+<android.net.wifi.ScanResult: java.lang.String operatorFriendlyName> -> _SOURCE_
+<android.net.wifi.ScanResult: java.lang.String venueName> -> _SOURCE_
+<android.net.wifi.ScanResult: long hessid> -> _SOURCE_
+<android.net.wifi.ScanResult: long timestamp> -> _SOURCE_
+
+% --- android.net.wifi.SoftApConfiguration ---
+<android.net.wifi.SoftApConfiguration: android.net.MacAddress getBssid()> -> _SOURCE_
+<android.net.wifi.SoftApConfiguration: android.net.wifi.WifiSsid getWifiSsid()> -> _SOURCE_
+
+% --- android.net.wifi.SupplicantState ---
+<android.net.wifi.SupplicantState: int[] getSupplicantState()> -> _SOURCE_
+
+% --- android.net.wifi.WifiInfo ---
+<android.net.wifi.WifiInfo: android.net.MacAddress getApMldMacAddress()> -> _SOURCE_
+<android.net.wifi.WifiInfo: int getNetworkId()> -> _SOURCE_
+<android.net.wifi.WifiInfo: java.lang.String getBSSID()> -> _SOURCE_
+<android.net.wifi.WifiInfo: java.lang.String getMacAddress()> -> _SOURCE_
+<android.net.wifi.WifiInfo: java.lang.String getPasspointFqdn()> -> _SOURCE_
+<android.net.wifi.WifiInfo: java.lang.String getPasspointProviderFriendlyName()> -> _SOURCE_
+<android.net.wifi.WifiInfo: java.lang.String getPasspointUniqueId()> -> _SOURCE_
+<android.net.wifi.WifiInfo: java.lang.String getSSID()> -> _SOURCE_
+
+% --- android.net.wifi.WifiManager ---
+<android.net.wifi.WifiManager: android.net.DhcpInfo getDhcpInfo()> -> _SOURCE_
+<android.net.wifi.WifiManager: android.net.wifi.WifiInfo getConnectionInfo()> -> _SOURCE_
+<android.net.wifi.WifiManager: java.util.List getConfiguredNetworks()> -> _SOURCE_
+
+% --- android.net.wifi.WifiSsid ---
+<android.net.wifi.WifiSsid: byte[] getOctets()> -> _SOURCE_
+
+% --- android.net.wifi.aware.Characteristics ---
+<android.net.wifi.aware.Characteristics: int getMaxMatchFilterLength()> -> _SOURCE_
+<android.net.wifi.aware.Characteristics: int getMaxServiceNameLength()> -> _SOURCE_
+<android.net.wifi.aware.Characteristics: int getMaxServiceSpecificInfoLength()> -> _SOURCE_
+
+% --- android.net.wifi.aware.DiscoverySession ---
+<android.net.wifi.aware.DiscoverySession: int getSessionId()> -> _SOURCE_
+<android.net.wifi.aware.DiscoverySession: void sendMessage(android.net.wifi.aware.PeerHandle,byte[],int)> -> _SOURCE_
+
+% --- android.net.wifi.aware.IdentityChangedListener ---
+<android.net.wifi.aware.IdentityChangedListener: void onIdentityChanged(byte[])> -> _SOURCE_
+
+% --- android.net.wifi.aware.PeerHandle ---
+<android.net.wifi.aware.PeerHandle: int peerId> -> _SOURCE_
+
+% --- android.net.wifi.aware.PublishConfig ---
+<android.net.wifi.aware.PublishConfig: java.lang.String getServiceName()> -> _SOURCE_
+
+% --- android.net.wifi.aware.SubscribeConfig ---
+<android.net.wifi.aware.SubscribeConfig: java.lang.String getServiceName()> -> _SOURCE_
+
+% --- android.net.wifi.aware.WifiAwareManager ---
+<android.net.wifi.aware.WifiAwareManager: android.net.wifi.aware.AwareResources getAvailableAwareResources()> -> _SOURCE_
+<android.net.wifi.aware.WifiAwareManager: android.net.wifi.aware.Characteristics getCharacteristics()> -> _SOURCE_
+<android.net.wifi.aware.WifiAwareManager: boolean isAvailable()> -> _SOURCE_
+<android.net.wifi.aware.WifiAwareManager: boolean isSetChannelOnDataPathSupported()> -> _SOURCE_
+
+% --- android.net.wifi.aware.WifiAwareSession ---
+<android.net.wifi.aware.WifiAwareSession: void publish(android.net.wifi.aware.PublishConfig,android.net.wifi.aware.DiscoverySessionCallback,java.util.concurrent.Executor)> -> _SOURCE_
+<android.net.wifi.aware.WifiAwareSession: void subscribe(android.net.wifi.aware.SubscribeConfig,android.net.wifi.aware.DiscoverySessionCallback,java.util.concurrent.Executor)> -> _SOURCE_
+
+% --- android.net.wifi.hotspot2.PasspointConfiguration ---
+<android.net.wifi.hotspot2.PasspointConfiguration: int getSubscriptionExpirationTimeMillis()> -> _SOURCE_
+<android.net.wifi.hotspot2.PasspointConfiguration: java.lang.String getFriendlyName()> -> _SOURCE_
+<android.net.wifi.hotspot2.PasspointConfiguration: java.lang.String getHomeSpFqdn()> -> _SOURCE_
+<android.net.wifi.hotspot2.PasspointConfiguration: java.lang.String getUniqueId()> -> _SOURCE_
+
+% --- android.net.wifi.hotspot2.pps.Credential ---
+<android.net.wifi.hotspot2.pps.Credential: java.lang.String getRealm()> -> _SOURCE_
+
+% --- android.net.wifi.hotspot2.pps.HomeSp ---
+<android.net.wifi.hotspot2.pps.HomeSp: java.lang.String getFqdn()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.HomeSp: java.lang.String getFriendlyName()> -> _SOURCE_
+
+% --- android.net.wifi.hotspot2.pps.Policy ---
+<android.net.wifi.hotspot2.pps.Policy: int getMinHomeDownlinkBandwidth()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.Policy: int getMinHomeUplinkBandwidth()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.Policy: int getMinRoamingDownlinkBandwidth()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.Policy: int getMinRoamingUplinkBandwidth()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.Policy: java.util.List getExcludedSsidList()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.Policy: java.util.Map getRequiredProtoPortMap()> -> _SOURCE_
+
+% --- android.net.wifi.hotspot2.pps.UpdateParameter ---
+<android.net.wifi.hotspot2.pps.UpdateParameter: byte[] getTrustRootCertSha256Fingerprint()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.UpdateParameter: int getUpdateIntervalInMinutes()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.UpdateParameter: java.lang.String getBase64EncodedPassword()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.UpdateParameter: java.lang.String getRestriction()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.UpdateParameter: java.lang.String getServerUri()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.UpdateParameter: java.lang.String getTrustRootCertUrl()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.UpdateParameter: java.lang.String getUpdateMethod()> -> _SOURCE_
+<android.net.wifi.hotspot2.pps.UpdateParameter: java.lang.String getUsername()> -> _SOURCE_
+
+% --- android.net.wifi.p2p.WifiP2pDevice ---
+<android.net.wifi.p2p.WifiP2pDevice: android.net.wifi.p2p.WifiP2pWfdInfo getWfdInfo()> -> _SOURCE_
+
+% --- android.net.wifi.p2p.WifiP2pDeviceList ---
+<android.net.wifi.p2p.WifiP2pDeviceList: java.util.Collection getDeviceList()> -> _SOURCE_
+
+% --- android.net.wifi.p2p.WifiP2pDirInfo ---
+<android.net.wifi.p2p.WifiP2pDirInfo: android.net.MacAddress getMacAddress()> -> _SOURCE_
+
+% --- android.net.wifi.p2p.WifiP2pManager ---
+<android.net.wifi.p2p.WifiP2pManager: void requestConnectionInfo(android.net.wifi.p2p.WifiP2pManager.Channel,android.net.wifi.p2p.WifiP2pManager.ConnectionInfoListener)> -> _SOURCE_
+<android.net.wifi.p2p.WifiP2pManager: void requestDeviceInfo(android.net.wifi.p2p.WifiP2pManager.Channel,android.net.wifi.p2p.WifiP2pManager.DeviceInfoListener)> -> _SOURCE_
+<android.net.wifi.p2p.WifiP2pManager: void requestGroupInfo(android.net.wifi.p2p.WifiP2pManager.Channel,android.net.wifi.p2p.WifiP2pManager.GroupInfoListener)> -> _SOURCE_
+<android.net.wifi.p2p.WifiP2pManager: void requestPeers(android.net.wifi.p2p.WifiP2pManager.Channel,android.net.wifi.p2p.WifiP2pManager.PeerListListener)> -> _SOURCE_
+
+% --- android.net.wifi.rtt.RangingResult ---
+<android.net.wifi.rtt.RangingResult: android.net.MacAddress getMacAddress()> -> _SOURCE_
+<android.net.wifi.rtt.RangingResult: byte[] getLci()> -> _SOURCE_
+<android.net.wifi.rtt.RangingResult: byte[] getLcr()> -> _SOURCE_
+<android.net.wifi.rtt.RangingResult: int getDistanceMm()> -> _SOURCE_
+<android.net.wifi.rtt.RangingResult: int getDistanceStdDevMm()> -> _SOURCE_
+<android.net.wifi.rtt.RangingResult: int getRssi()> -> _SOURCE_
+<android.net.wifi.rtt.RangingResult: int getStatus()> -> _SOURCE_
+<android.net.wifi.rtt.RangingResult: long getTimestamp()> -> _SOURCE_
+
+% --- android.net.wifi.rtt.WifiRttManager ---
+<android.net.wifi.rtt.WifiRttManager: boolean isAvailable()> -> _SOURCE_
+<android.net.wifi.rtt.WifiRttManager: void startRanging(android.net.wifi.rtt.RangingRequest,java.util.concurrent.Executor,android.net.wifi.rtt.RangingResultCallback)> -> _SOURCE_
+
+% --- android.nfc.NfcAdapter ---
+<android.nfc.NfcAdapter: android.nfc.NfcAdapter getDefaultAdapter(android.content.Context)> -> _SOURCE_
+<android.nfc.NfcAdapter: boolean isEnabled()> -> _SOURCE_
+<android.nfc.NfcAdapter: boolean isSecureNfcEnabled()> -> _SOURCE_
+
+% --- android.opengl.GLES10 ---
+<android.opengl.GLES10: java.lang.String glGetString(int)> -> _SOURCE_
+
+% --- android.opengl.GLES20 ---
+<android.opengl.GLES20: java.lang.String glGetString(int)> -> _SOURCE_
+
+% --- android.opengl.GLES30 ---
+<android.opengl.GLES30: java.lang.String glGetStringi(int,int)> -> _SOURCE_
+
+% --- android.os.BatteryManager ---
+<android.os.BatteryManager: int getIntExtra(java.lang.String,int)> -> _SOURCE_
+<android.os.BatteryManager: int getIntProperty(int)> -> _SOURCE_
+<android.os.BatteryManager: java.lang.String getStringExtra(java.lang.String)> -> _SOURCE_
+<android.os.BatteryManager: long getLongExtra(java.lang.String,long)> -> _SOURCE_
+
+% --- android.os.Build ---
+<android.os.Build: int getMajorSdkVersion(int)> -> _SOURCE_
+<android.os.Build: int getMinorSdkVersion(int)> -> _SOURCE_
+<android.os.Build: java.lang.String BOARD> -> _SOURCE_
+<android.os.Build: java.lang.String BOOTLOADER> -> _SOURCE_
+<android.os.Build: java.lang.String BRAND> -> _SOURCE_
+<android.os.Build: java.lang.String CPU_ABI2> -> _SOURCE_
+<android.os.Build: java.lang.String CPU_ABI> -> _SOURCE_
+<android.os.Build: java.lang.String DEVICE> -> _SOURCE_
+<android.os.Build: java.lang.String DISPLAY> -> _SOURCE_
+<android.os.Build: java.lang.String FINGERPRINT> -> _SOURCE_
+<android.os.Build: java.lang.String HARDWARE> -> _SOURCE_
+<android.os.Build: java.lang.String HOST> -> _SOURCE_
+<android.os.Build: java.lang.String ID> -> _SOURCE_
+<android.os.Build: java.lang.String MANUFACTURER> -> _SOURCE_
+<android.os.Build: java.lang.String MODEL> -> _SOURCE_
+<android.os.Build: java.lang.String ODM_SKU> -> _SOURCE_
+<android.os.Build: java.lang.String PRODUCT> -> _SOURCE_
+<android.os.Build: java.lang.String RADIO> -> _SOURCE_
+<android.os.Build: java.lang.String SERIAL> -> _SOURCE_
+<android.os.Build: java.lang.String SKU> -> _SOURCE_
+<android.os.Build: java.lang.String SOC_MANUFACTURER> -> _SOURCE_
+<android.os.Build: java.lang.String SOC_MODEL> -> _SOURCE_
+<android.os.Build: java.lang.String TYPE> -> _SOURCE_
+<android.os.Build: java.lang.String UNKNOWN> -> _SOURCE_
+<android.os.Build: java.lang.String USER> -> _SOURCE_
+<android.os.Build: java.lang.String getHost()> -> _SOURCE_
+<android.os.Build: java.lang.String getRadioVersion()> -> _SOURCE_
+<android.os.Build: java.lang.String getSerial()> -> _SOURCE_
+<android.os.Build: java.lang.String getTags()> -> _SOURCE_
+<android.os.Build: java.lang.String getType()> -> _SOURCE_
+<android.os.Build: java.lang.String getUser()> -> _SOURCE_
+<android.os.Build: java.lang.String[] SUPPORTED_32_BIT_ABIS> -> _SOURCE_
+<android.os.Build: java.lang.String[] SUPPORTED_64_BIT_ABIS> -> _SOURCE_
+<android.os.Build: java.lang.String[] SUPPORTED_ABIS> -> _SOURCE_
+<android.os.Build: java.util.List getFingerprintedPartitions()> -> _SOURCE_
+<android.os.Build: long TIME> -> _SOURCE_
+<android.os.Build: long getTime()> -> _SOURCE_
+
+% --- android.os.Build$Partition ---
+<android.os.Build$Partition: java.lang.String PARTITION_NAME_SYSTEM> -> _SOURCE_
+<android.os.Build$Partition: java.lang.String getFingerprint()> -> _SOURCE_
+<android.os.Build$Partition: java.lang.String getName()> -> _SOURCE_
+<android.os.Build$Partition: long getBuildTimeMillis()> -> _SOURCE_
+
+% --- android.os.Build$VERSION ---
+<android.os.Build$VERSION: int BASE_OS_INT> -> _SOURCE_
+<android.os.Build$VERSION: int MEDIA_PERFORMANCE_CLASS> -> _SOURCE_
+<android.os.Build$VERSION: int PREVIEW_SDK_INT> -> _SOURCE_
+<android.os.Build$VERSION: int SDK> -> _SOURCE_
+<android.os.Build$VERSION: int SDK_INT> -> _SOURCE_
+<android.os.Build$VERSION: java.lang.String BASE_OS> -> _SOURCE_
+<android.os.Build$VERSION: java.lang.String CODENAME> -> _SOURCE_
+<android.os.Build$VERSION: java.lang.String INCREMENTAL> -> _SOURCE_
+<android.os.Build$VERSION: java.lang.String RELEASE> -> _SOURCE_
+<android.os.Build$VERSION: java.lang.String RELEASE_OR_CODENAME> -> _SOURCE_
+<android.os.Build$VERSION: java.lang.String RELEASE_OR_PREVIEW_DISPLAY> -> _SOURCE_
+<android.os.Build$VERSION: java.lang.String SECURITY_PATCH> -> _SOURCE_
+
+% --- android.os.Build$VERSION_CODES ---
+<android.os.Build$VERSION_CODES: int BASE> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int BASE_1_1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int CUPCAKE> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int CUR_DEVELOPMENT> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int DONUT> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int ECLAIR> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int ECLAIR_0_1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int ECLAIR_MR1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int FROYO> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int GINGERBREAD> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int GINGERBREAD_MR1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int HONEYCOMB> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int HONEYCOMB_MR1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int HONEYCOMB_MR2> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int ICE_CREAM_SANDWICH> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int ICE_CREAM_SANDWICH_MR1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int JELLY_BEAN> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int JELLY_BEAN_MR1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int JELLY_BEAN_MR2> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int KITKAT> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int KITKAT_WATCH> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int L> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int LOLLIPOP> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int LOLLIPOP_MR1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int M> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int N> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int N_MR1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int O> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int O_MR1> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int P> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int Q> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int R> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int S> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int S_V2> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int TIRAMISU> -> _SOURCE_
+<android.os.Build$VERSION_CODES: int UPSIDE_DOWN_CAKE> -> _SOURCE_
+
+% --- android.os.Debug ---
+<android.os.Debug: long getNativeHeapAllocatedSize()> -> _SOURCE_
+<android.os.Debug: long getNativeHeapSize()> -> _SOURCE_
+
+% --- android.os.Environment ---
+<android.os.Environment: java.io.File getDataDirectory()> -> _SOURCE_
+<android.os.Environment: java.io.File getDownloadCacheDirectory()> -> _SOURCE_
+<android.os.Environment: java.io.File getExternalStorageDirectory()> -> _SOURCE_
+<android.os.Environment: java.io.File getRootDirectory()> -> _SOURCE_
+<android.os.Environment: java.lang.String getExternalStorageState()> -> _SOURCE_
+
+% --- android.os.PowerManager ---
+<android.os.PowerManager: boolean isInteractive()> -> _SOURCE_
+<android.os.PowerManager: boolean isPowerSaveMode()> -> _SOURCE_
+
+% --- android.os.Process ---
+<android.os.Process: int myTid()> -> _SOURCE_
+<android.os.Process: int myUid()> -> _SOURCE_
+
+% --- android.os.StatFs ---
+<android.os.StatFs: int getAvailableBlocks()> -> _SOURCE_
+<android.os.StatFs: int getBlockCount()> -> _SOURCE_
+<android.os.StatFs: int getBlockSize()> -> _SOURCE_
+<android.os.StatFs: long getAvailableBlocks()> -> _SOURCE_
+<android.os.StatFs: long getAvailableBlocksLong()> -> _SOURCE_
+<android.os.StatFs: long getAvailableBytes()> -> _SOURCE_
+<android.os.StatFs: long getBlockCount()> -> _SOURCE_
+<android.os.StatFs: long getBlockCountLong()> -> _SOURCE_
+<android.os.StatFs: long getBlockSize()> -> _SOURCE_
+<android.os.StatFs: long getBlockSizeLong()> -> _SOURCE_
+<android.os.StatFs: long getFreeBlocksLong()> -> _SOURCE_
+<android.os.StatFs: long getFreeBytes()> -> _SOURCE_
+<android.os.StatFs: long getTotalBlocksLong()> -> _SOURCE_
+<android.os.StatFs: long getTotalBytes()> -> _SOURCE_
+
+% --- android.os.SystemClock ---
+<android.os.SystemClock: long currentThreadTimeMicro()> -> _SOURCE_
+<android.os.SystemClock: long currentThreadTimeMillis()> -> _SOURCE_
+<android.os.SystemClock: long currentTimeMicro()> -> _SOURCE_
+<android.os.SystemClock: long currentTimeMillis()> -> _SOURCE_
+<android.os.SystemClock: long elapsedRealtime()> -> _SOURCE_
+<android.os.SystemClock: long uptimeMillis()> -> _SOURCE_
+
+% --- android.os.SystemProperties ---
+<android.os.SystemProperties: boolean getBoolean(java.lang.String, boolean)> -> _SOURCE_
+<android.os.SystemProperties: int getInt(java.lang.String, int)> -> _SOURCE_
+<android.os.SystemProperties: java.lang.String get(java.lang.String)> -> _SOURCE_
+<android.os.SystemProperties: java.lang.String get(java.lang.String, java.lang.String)> -> _SOURCE_
+
+% --- android.os.UserManager ---
+<android.os.UserManager: boolean isAdminUser()> -> _SOURCE_
+<android.os.UserManager: boolean isDemoUser()> -> _SOURCE_
+<android.os.UserManager: boolean isSystemUser()> -> _SOURCE_
+<android.os.UserManager: int getUserCount()> -> _SOURCE_
+<android.os.UserManager: java.lang.String getUserName()> -> _SOURCE_
+<android.os.UserManager: java.util.List getUserProfiles()> -> _SOURCE_
+<android.os.UserManager: long getSerialNumberForUser(android.os.UserHandle)> -> _SOURCE_
+<android.os.UserManager: long getUserCreationTime(android.os.UserHandle)> -> _SOURCE_
+
+% --- android.os.storage.StorageManager ---
+<android.os.storage.StorageManager: java.util.UUID getUuidForPath(java.io.File)> -> _SOURCE_
+
+% --- android.os.storage.StorageVolume ---
+<android.os.storage.StorageVolume: java.lang.String getUuid()> -> _SOURCE_
+<android.os.storage.StorageVolume: java.util.UUID getStorageUuid()> -> _SOURCE_
+
+% --- android.provider.Settings$Global ---
+<android.provider.Settings$Global: float getFloat(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+<android.provider.Settings$Global: int getInt(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+<android.provider.Settings$Global: java.lang.String getString(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+<android.provider.Settings$Global: long getLong(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+
+% --- android.provider.Settings$Secure ---
+<android.provider.Settings$Secure: float getFloat(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+<android.provider.Settings$Secure: int getInt(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+<android.provider.Settings$Secure: java.lang.String getString(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+<android.provider.Settings$Secure: java.lang.String getString(android.content.ContentResolver,java.lang.String)> -> _SOURCE_
+<android.provider.Settings$Secure: long getLong(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+
+% --- android.provider.Settings$System ---
+<android.provider.Settings$System: float getFloat(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+<android.provider.Settings$System: int getInt(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+<android.provider.Settings$System: java.lang.String getString(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+<android.provider.Settings$System: java.lang.String getString(android.content.ContentResolver,java.lang.String)> -> _SOURCE_
+<android.provider.Settings$System: long getLong(android.content.ContentResolver, java.lang.String)> -> _SOURCE_
+
+% --- android.security.AttestedKeyPair ---
+<android.security.AttestedKeyPair: java.security.KeyPair getKeyPair()> -> _SOURCE_
+
+% --- android.security.KeyChain ---
+<android.security.KeyChain: java.security.PrivateKey getPrivateKey(android.content.Context, java.lang.String)> -> _SOURCE_
+<android.security.KeyChain: java.security.cert.X509Certificate getCertificateChain(android.content.Context, java.lang.String)> -> _SOURCE_
+
+% --- android.system.Os ---
+<android.system.Os: android.system.StructUtsname uname()> -> _SOURCE_
+
+% --- android.telecom.TelecomManager ---
+<android.telecom.TelecomManager: java.lang.String getLine1Number(android.telecom.PhoneAccountHandle)> -> _SOURCE_
+<android.telecom.TelecomManager: java.lang.String getVoiceMailNumber(android.telecom.PhoneAccountHandle)> -> _SOURCE_
+
+% --- android.telephony.CdmaCellLocation ---
+<android.telephony.CdmaCellLocation: int getBaseStationId()> -> _SOURCE_
+<android.telephony.CdmaCellLocation: int getBaseStationLatitude()> -> _SOURCE_
+<android.telephony.CdmaCellLocation: int getBaseStationLongitude()> -> _SOURCE_
+
+% --- android.telephony.CellIdentityGsm ---
+<android.telephony.CellIdentityGsm: java.lang.String getMccString()> -> _SOURCE_
+<android.telephony.CellIdentityGsm: java.lang.String getMncString()> -> _SOURCE_
+<android.telephony.CellIdentityGsm: java.lang.String getMobileNetworkOperator()> -> _SOURCE_
+
+% --- android.telephony.CellIdentityLte ---
+<android.telephony.CellIdentityLte: java.lang.String getMccString()> -> _SOURCE_
+<android.telephony.CellIdentityLte: java.lang.String getMncString()> -> _SOURCE_
+<android.telephony.CellIdentityLte: java.lang.String getMobileNetworkOperator()> -> _SOURCE_
+
+% --- android.telephony.CellIdentityNr ---
+<android.telephony.CellIdentityNr: java.lang.String getMccString()> -> _SOURCE_
+<android.telephony.CellIdentityNr: java.lang.String getMncString()> -> _SOURCE_
+
+% --- android.telephony.CellIdentityTdscdma ---
+<android.telephony.CellIdentityTdscdma: java.lang.String getMccString()> -> _SOURCE_
+<android.telephony.CellIdentityTdscdma: java.lang.String getMncString()> -> _SOURCE_
+<android.telephony.CellIdentityTdscdma: java.lang.String getMobileNetworkOperator()> -> _SOURCE_
+
+% --- android.telephony.CellIdentityWcdma ---
+<android.telephony.CellIdentityWcdma: java.lang.String getMccString()> -> _SOURCE_
+<android.telephony.CellIdentityWcdma: java.lang.String getMncString()> -> _SOURCE_
+<android.telephony.CellIdentityWcdma: java.lang.String getMobileNetworkOperator()> -> _SOURCE_
+
+% --- android.telephony.CellInfo ---
+<android.telephony.CellInfo: int getCellIdentity()> -> _SOURCE_
+<android.telephony.CellInfo: int getCellSignalStrength()> -> _SOURCE_
+
+% --- android.telephony.ServiceState ---
+<android.telephony.ServiceState: java.lang.String getOperatorAlphaLong()> -> _SOURCE_
+<android.telephony.ServiceState: java.lang.String getOperatorAlphaShort()> -> _SOURCE_
+<android.telephony.ServiceState: java.lang.String getOperatorNumeric()> -> _SOURCE_
+
+% --- android.telephony.SubscriptionInfo ---
+<android.telephony.SubscriptionInfo: int getSubscriptionId()> -> _SOURCE_
+<android.telephony.SubscriptionInfo: java.lang.CharSequence getCarrierName()> -> _SOURCE_
+<android.telephony.SubscriptionInfo: java.lang.String getIccId()> -> _SOURCE_
+<android.telephony.SubscriptionInfo: java.lang.String getMccString()> -> _SOURCE_
+<android.telephony.SubscriptionInfo: java.lang.String getMncString()> -> _SOURCE_
+<android.telephony.SubscriptionInfo: java.lang.String getNumber()> -> _SOURCE_
+
+% --- android.telephony.SubscriptionManager ---
+<android.telephony.SubscriptionManager: int getDefaultDataSubscriptionId()> -> _SOURCE_
+<android.telephony.SubscriptionManager: int getDefaultSmsSubscriptionId()> -> _SOURCE_
+<android.telephony.SubscriptionManager: int getDefaultVoiceSubscriptionId()> -> _SOURCE_
+<android.telephony.SubscriptionManager: java.util.List getActiveSubscriptionInfoList()> -> _SOURCE_
+
+% --- android.telephony.TelephonyManager ---
+<android.telephony.TelephonyManager: boolean isNetworkRoaming()> -> _SOURCE_
+<android.telephony.TelephonyManager: int getDataNetworkType()> -> _SOURCE_
+<android.telephony.TelephonyManager: int getPhoneCount()> -> _SOURCE_
+<android.telephony.TelephonyManager: int getPhoneCount(int)> -> _SOURCE_
+<android.telephony.TelephonyManager: int getPhoneType()> -> _SOURCE_
+<android.telephony.TelephonyManager: int getSimCount()> -> _SOURCE_
+<android.telephony.TelephonyManager: int getSimState()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getDeviceId()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getDeviceId(int)> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getDeviceSoftwareVersion()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getGroupIdLevel1()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getImei()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getImei(int)> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getLine1Number()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getMeid()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getMeid(int)> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getNetworkCountryIso()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getNetworkCountryIso(int)> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getNetworkOperator()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getNetworkOperatorName()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getNetworkType()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getPhoneType()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getPrimaryImei()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getSimCountryIso()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getSimOperator()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getSimOperatorName()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getSimSerialNumber()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getSubscriberId()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getTypeAllocationCode()> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getTypeAllocationCode(int)> -> _SOURCE_
+<android.telephony.TelephonyManager: java.lang.String getVoiceMailNumber()> -> _SOURCE_
+
+% --- android.telephony.UiccCardInfo ---
+<android.telephony.UiccCardInfo: int getCardId()> -> _SOURCE_
+<android.telephony.UiccCardInfo: java.lang.String getEid()> -> _SOURCE_
+<android.telephony.UiccCardInfo: java.lang.String getIccId()> -> _SOURCE_
+
+% --- android.telephony.UiccPortInfo ---
+<android.telephony.UiccPortInfo: java.lang.String getIccId()> -> _SOURCE_
+
+% --- android.telephony.emergency.EmergencyNumber ---
+<android.telephony.emergency.EmergencyNumber: java.lang.String getCountryIso()> -> _SOURCE_
+<android.telephony.emergency.EmergencyNumber: java.lang.String getMnc()> -> _SOURCE_
+
+% --- android.telephony.euicc.EuiccInfo ---
+<android.telephony.euicc.EuiccInfo: java.lang.String getOsVersion()> -> _SOURCE_
+
+% --- android.telephony.euicc.EuiccManager ---
+<android.telephony.euicc.EuiccManager: android.telephony.euicc.EuiccInfo getEuiccInfo()> -> _SOURCE_
+<android.telephony.euicc.EuiccManager: java.lang.String getEid()> -> _SOURCE_
+<android.telephony.euicc.EuiccManager: long getAvailableMemoryInBytes()> -> _SOURCE_
+
+% --- android.telephony.gsm.GsmCellLocation ---
+<android.telephony.gsm.GsmCellLocation: int getCid()> -> _SOURCE_
+<android.telephony.gsm.GsmCellLocation: int getLac()> -> _SOURCE_
+<android.telephony.gsm.GsmCellLocation: int getPsc()> -> _SOURCE_
+
+% --- android.util.DisplayMetrics ---
+<android.util.DisplayMetrics: float density> -> _SOURCE_
+<android.util.DisplayMetrics: float scaledDensity> -> _SOURCE_
+<android.util.DisplayMetrics: float xdpi> -> _SOURCE_
+<android.util.DisplayMetrics: float ydpi> -> _SOURCE_
+<android.util.DisplayMetrics: int densityDpi> -> _SOURCE_
+<android.util.DisplayMetrics: int heightPixels> -> _SOURCE_
+<android.util.DisplayMetrics: int widthPixels> -> _SOURCE_
+<android.util.DisplayMetrics: java.lang.String toString()> -> _SOURCE_
+
+% --- android.view.Display ---
+<android.view.Display: android.graphics.Point getSize(android.graphics.Point)> -> _SOURCE_
+<android.view.Display: android.graphics.Rect getRectSize()> -> _SOURCE_
+<android.view.Display: android.view.Display$Mode getMode()> -> _SOURCE_
+<android.view.Display: float getRefreshRate()> -> _SOURCE_
+<android.view.Display: int getCutout()> -> _SOURCE_
+<android.view.Display: int getFlags()> -> _SOURCE_
+<android.view.Display: int getHeight()> -> _SOURCE_
+<android.view.Display: int getMode()> -> _SOURCE_
+<android.view.Display: int getOrientation()> -> _SOURCE_
+<android.view.Display: int getRotation()> -> _SOURCE_
+<android.view.Display: int getWidth()> -> _SOURCE_
+<android.view.Display: void getMetrics(android.util.DisplayMetrics)> -> _SOURCE_
+
+% --- android.view.InputDevice ---
+<android.view.InputDevice: int getVendorId()> -> _SOURCE_
+
+% --- android.view.InputMethodInfo ---
+<android.view.InputMethodInfo: java.lang.String getPackageName()> -> _SOURCE_
+<android.view.InputMethodInfo: java.lang.String getServiceName()> -> _SOURCE_
+
+% --- android.view.InputMethodManager ---
+<android.view.InputMethodManager: android.view.inputmethod.InputMethodInfo getCurrentInputMethodInfo()> -> _SOURCE_
+<android.view.InputMethodManager: android.view.inputmethod.InputMethodSubtype getCurrentInputMethodSubtype()> -> _SOURCE_
+<android.view.InputMethodManager: android.view.inputmethod.InputMethodSubtype getLastInputMethodSubtype()> -> _SOURCE_
+
+% --- android.view.InputMethodSubtype ---
+
+% --- android.view.inputmethod.InputMethodSubtype ---
+<android.view.inputmethod.InputMethodSubtype: java.lang.String getLanguageTag()> -> _SOURCE_
+<android.view.inputmethod.InputMethodSubtype: java.lang.String getLocale()> -> _SOURCE_
+
+% --- android.webkit.WebSettings ---
+<android.webkit.WebSettings: java.lang.String getUserAgentString()> -> _SOURCE_
+
+% --- com.google.android.gms.ads.identifier.AdvertisingIdClient$Info ---
+<com.google.android.gms.ads.identifier.AdvertisingIdClient$Info: java.lang.String getID()> -> _SOURCE_
+
+% --- java.lang.Runtime ---
+<java.lang.Runtime: int availableProcessors()> -> _SOURCE_
+<java.lang.Runtime: long maxMemory()> -> _SOURCE_
+<java.lang.Runtime: long totalMemory()> -> _SOURCE_
+
+% --- java.lang.System ---
+<java.lang.System: java.lang.String getProperty(java.lang.String)> -> _SOURCE_
+<java.lang.System: java.lang.String getProperty(java.lang.String, java.lang.String)> -> _SOURCE_
+<java.lang.System: java.lang.String getenv(java.lang.String)> -> _SOURCE_
+<java.lang.System: java.util.Map getenv()> -> _SOURCE_
+<java.lang.System: java.util.Properties getProperty()> -> _SOURCE_
+
+% --- java.net.NetworkInterface ---
+<java.net.NetworkInterface: byte[] getHardwareAddress()> -> _SOURCE_
+<java.net.NetworkInterface: int getIndex()> -> _SOURCE_
+<java.net.NetworkInterface: int getMTU()> -> _SOURCE_
+<java.net.NetworkInterface: java.lang.String getName()> -> _SOURCE_
+<java.net.NetworkInterface: java.util.Enumeration getInetAddresses()> -> _SOURCE_
+<java.net.NetworkInterface: java.util.List getInterfaceAddresses()> -> _SOURCE_
+
+% --- java.security.Security ---
+<java.security.Security: java.security.Provider getProvider(java.lang.String)> -> _SOURCE_
+<java.security.Security: java.security.Provider[] getProviders()> -> _SOURCE_
+
+% --- java.time.ZoneId ---
+<java.time.ZoneId: java.lang.String getId()> -> _SOURCE_
+
+% --- java.util.Locale ---
+<java.util.Locale: java.lang.String getCountry()> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayCountry()> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayCountry(java.util.Locale)> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayLanguage()> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayLanguage(java.util.Locale)> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayName()> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayName(java.util.Locale)> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayScript()> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayScript(java.util.Locale)> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayVariant()> -> _SOURCE_
+<java.util.Locale: java.lang.String getDisplayVariant(java.util.Locale)> -> _SOURCE_
+<java.util.Locale: java.lang.String getISO3Country()> -> _SOURCE_
+<java.util.Locale: java.lang.String getISO3Language()> -> _SOURCE_
+<java.util.Locale: java.lang.String getLanguage()> -> _SOURCE_
+<java.util.Locale: java.lang.String getScript()> -> _SOURCE_
+<java.util.Locale: java.lang.String getVariant()> -> _SOURCE_
+<java.util.Locale: java.util.Locale[] getAvailableLocales()> -> _SOURCE_
+
+% --- java.util.TimeZone ---
+<java.util.TimeZone: java.lang.String getDisplayName()> -> _SOURCE_
+<java.util.TimeZone: java.lang.String getDisplayName(boolean, int)> -> _SOURCE_
+<java.util.TimeZone: java.lang.String getDisplayName(boolean, int, java.util.Locale)> -> _SOURCE_
+<java.util.TimeZone: java.lang.String getDisplayName(java.util.Locale)> -> _SOURCE_
+<java.util.TimeZone: java.lang.String getID()> -> _SOURCE_
+
+% --- java.util.UUID ---
+<java.util.UUID: java.util.UUID randomUUID()> -> _SOURCE_
+
+% --- File Reading (only APIs whose filename is a parameter) ---
+<java.io.FileInputStream: void <init>(java.lang.String)> -> _SOURCE_
+<java.io.FileInputStream: void <init>(java.io.File)> -> _SOURCE_
+<java.io.FileReader: void <init>(java.lang.String)> -> _SOURCE_
+<java.io.FileReader: void <init>(java.io.File)> -> _SOURCE_
+<java.io.RandomAccessFile: void <init>(java.lang.String,java.lang.String)> -> _SOURCE_
+<java.io.RandomAccessFile: void <init>(java.io.File,java.lang.String)> -> _SOURCE_
+<java.util.Scanner: void <init>(java.io.File)> -> _SOURCE_
+<java.util.Scanner: void <init>(java.io.File,java.lang.String)> -> _SOURCE_
+<java.nio.file.Files: byte[] readAllBytes(java.nio.file.Path)> -> _SOURCE_
+<java.nio.file.Files: java.util.List readAllLines(java.nio.file.Path)> -> _SOURCE_
+<java.nio.file.Files: java.util.List readAllLines(java.nio.file.Path,java.nio.charset.Charset)> -> _SOURCE_
+<java.nio.file.Files: java.io.BufferedReader newBufferedReader(java.nio.file.Path)> -> _SOURCE_
+<java.nio.file.Files: java.io.BufferedReader newBufferedReader(java.nio.file.Path,java.nio.charset.Charset)> -> _SOURCE_
+<android.content.res.AssetManager: java.io.InputStream open(java.lang.String)> -> _SOURCE_
+<android.content.res.AssetManager: java.io.InputStream open(java.lang.String,int)> -> _SOURCE_
+<android.content.Context: java.io.FileInputStream openFileInput(java.lang.String)> -> _SOURCE_
+<android.content.ContextWrapper: java.io.FileInputStream openFileInput(java.lang.String)> -> _SOURCE_
+<android.os.FileUtils: java.lang.String readTextFile(java.io.File,int,java.lang.String)> -> _SOURCE_
+<java.util.Scanner: void <init>(java.io.File,java.nio.charset.Charset)> -> _SOURCE_
+<java.util.Scanner: void <init>(java.nio.file.Path)> -> _SOURCE_
+<java.util.Scanner: void <init>(java.nio.file.Path,java.lang.String)> -> _SOURCE_
+
+% --- Command Execution (only APIs whose command is a parameter) ---
+<java.lang.Runtime: java.lang.Process exec(java.lang.String)> -> _SOURCE_
+<java.lang.Runtime: java.lang.Process exec(java.lang.String,java.lang.String[])> -> _SOURCE_
+<java.lang.Runtime: java.lang.Process exec(java.lang.String,java.lang.String[],java.io.File)> -> _SOURCE_
+<java.lang.Runtime: java.lang.Process exec(java.lang.String[])> -> _SOURCE_
+<java.lang.Runtime: java.lang.Process exec(java.lang.String[],java.lang.String[])> -> _SOURCE_
+<java.lang.Runtime: java.lang.Process exec(java.lang.String[],java.lang.String[],java.io.File)> -> _SOURCE_
+<java.lang.ProcessBuilder: void <init>(java.util.List)> -> _SOURCE_
+<java.lang.ProcessBuilder: void <init>(java.lang.String[])> -> _SOURCE_
+<java.lang.ProcessBuilder: java.lang.ProcessBuilder command(java.util.List)> -> _SOURCE_
+<java.lang.ProcessBuilder: java.lang.ProcessBuilder command(java.lang.String[])> -> _SOURCE_
+
+%--------------SINK--------------%
+
+%--1.network
+<java.net.HttpURLConnection: java.io.OutputStream getOutputStream()> -> _SINK_
+<java.net.Socket: java.io.OutputStream getOutputStream()> -> _SINK_
+<java.net.URLConnection: java.io.OutputStream getOutputStream()> -> _SINK_
+<javax.net.ssl.HttpsURLConnection: java.io.OutputStream getOutputStream()> -> _SINK_
+
+<java.nio.channels.SocketChannel: int write(java.nio.ByteBuffer)> -> _SINK_
+<java.nio.channels.SocketChannel: long write(java.nio.ByteBuffer[])> -> _SINK_
+<java.nio.channels.SocketChannel: long write(java.nio.ByteBuffer[], int, int)> -> _SINK_
+<java.nio.channels.AsynchronousSocketChannel: java.util.concurrent.Future<java.lang.Integer> write(java.nio.ByteBuffer src)> -> _SINK_
+
+<okhttp3.Call: okhttp3.Response execute()> -> _SINK_
+<okhttp3.Call: void enqueue(okhttp3.Callback)> -> _SINK_
+
+<org.apache.http.client.HttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)> -> _SINK_
+
+%--2.database
+<android.database.DatabaseUtils$InsertHelper: long insert(android.content.ContentValues)> -> _SINK_
+
+<android.database.sqlite.SQLiteDatabase: long insert(java.lang.String, java.lang.String, android.content.ContentValues)> -> _SINK_
+<android.database.sqlite.SQLiteDatabase: long insertOrThrow(java.lang.String, java.lang.String, android.content.ContentValues)> -> _SINK_
+<android.database.sqlite.SQLiteDatabase: long insertWithOnConflict(java.lang.String, java.lang.String, android.content.ContentValues, int)> -> _SINK_
+
+%--3.storage
+<android.content.SharedPreferences$Editor: void apply()> -> _SINK_
+<android.content.SharedPreferences$Editor: boolean commit()> -> _SINK_
+
+<java.io.FileOutputStream: void write(byte[])> -> _SINK_
+<java.io.FileOutputStream: void write(byte[],int,int)> -> _SINK_
+<java.io.FileOutputStream: void write(int)> -> _SINK_
+<java.io.ObjectOutputStream: void writeObject(java.lang.Object)> -> _SINK_
+<java.io.OutputStream: void write(byte[])> -> _SINK_
+<java.io.OutputStream: void write(byte[],int,int)> -> _SINK_
+<java.io.OutputStream: void write(int)> -> _SINK_
+<java.io.OutputStreamWriter: void write(char[])> -> _SINK_
+<java.io.OutputStreamWriter: void write(char[],int,int)> -> _SINK_
+<java.io.OutputStreamWriter: void write(int)> -> _SINK_
+<java.io.OutputStreamWriter: void write(java.lang.String)> -> _SINK_
+<java.io.OutputStreamWriter: void write(java.lang.String,int,int)> -> _SINK_
+<java.io.Writer: void write(char[])> -> _SINK_
+<java.io.Writer: void write(char[],int,int)> -> _SINK_
+<java.io.Writer: void write(int)> -> _SINK_
+<java.io.Writer: void write(java.lang.String)> -> _SINK_
+<java.io.Writer: void write(java.lang.String,int,int)> -> _SINK_
+

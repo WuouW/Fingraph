@@ -1,0 +1,22 @@
+# Python bytecode / caches
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Java / Maven build outputs
+**/target/
+static_analysis/target/
+*.class
+*.jar
+
+# JVM crash / analysis logs
+hs_err_pid*
+*.log
+*.stackdump
+
+# IDE / OS metadata
+.idea/
+.vscode/
+.DS_Store

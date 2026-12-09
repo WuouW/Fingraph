@@ -1,0 +1,38 @@
+data:
+  processed_path: "../data/preprocessed_graphs.pt"
+  vocab_path: "../data/processed/vocab.pkl"
+  finetune_data_dir: "../data/pcg_finetune"
+
+model:
+  input_dim: 90
+  hidden_dim: 64
+  num_layers: 2
+  gat_heads: 2
+  projection_dim: 64
+
+pretrain:
+  epochs: 130
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 1.0e-5
+  temperature: 0.2
+  output_path: "../model/gat_encoder_pretrained.pth"
+  checkpoint_path: "../model/latest_checkpoint.pth"
+
+augmentations:
+  path_preserving_drop:
+    p: 0.3
+  source_feature_aug:
+    add_prob: 0.1
+    remove_prob: 0.1
+  edge_removing:
+    pe: 0.2
+  feature_masking:
+    pf: 0.2
+
+finetune:
+  epochs: 200
+  learning_rate: 0.001
+  finetune_output_path: "../model/finetune.pth"
+  num_classes: 2
+  early_stopping_patience: 10

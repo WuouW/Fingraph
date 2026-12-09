@@ -1,0 +1,24 @@
+<java.security.MessageDigest: void update(byte[])> -> @param[0] -> @base
+<java.security.MessageDigest: byte[] digest()> -> @base -> @return
+<java.security.MessageDigest: byte[] digest(byte[])> -> @param[0] -> @return
+
+<javax.crypto.Mac: void update(byte[])> -> @param[0] -> @base
+<javax.crypto.Mac: byte[] doFinal()> -> @base -> @return
+<javax.crypto.Mac: byte[] doFinal(byte[])> -> @param[0] -> @return
+
+<android.util.Base64: java.lang.String encodeToString(byte[],int)> -> @param[0] -> @return
+<android.util.Base64: byte[] encode(byte[],int)> -> @param[0] -> @return
+<android.util.Base64: byte[] decode(java.lang.String,int)> -> @param[0] -> @return
+<android.util.Base64: byte[] decode(byte[],int)> -> @param[0] -> @return
+
+<java.util.Base64$Encoder: java.lang.String encodeToString(byte[])> -> @param[0] -> @return
+<java.util.Base64$Encoder: byte[] encode(byte[])> -> @param[0] -> @return
+<java.util.Base64$Decoder: byte[] decode(java.lang.String)> -> @param[0] -> @return
+<java.util.Base64$Decoder: byte[] decode(byte[])> -> @param[0] -> @return
+
+<java.net.URLEncoder: java.lang.String encode(java.lang.String,java.lang.String)> -> @param[0] -> @return
+
+<javax.crypto.Cipher: byte[] update(byte[])> -> @param[0] -> @return
+<javax.crypto.Cipher: void update(byte[],int,int,byte[])> -> @param[0] -> @base
+<javax.crypto.Cipher: byte[] doFinal(byte[])> -> @param[0] -> @return
+<javax.crypto.Cipher: byte[] doFinal()> -> @base -> @return

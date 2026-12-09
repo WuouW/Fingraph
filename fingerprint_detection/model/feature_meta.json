@@ -1,0 +1,104 @@
+{
+ "schema": {
+  "blocks": [
+   {
+    "name": "API",
+    "start": 0,
+    "end": 9,
+    "group": "content"
+   },
+   {
+    "name": "Source",
+    "start": 9,
+    "end": 53,
+    "group": "content"
+   },
+   {
+    "name": "Sink",
+    "start": 53,
+    "end": 57,
+    "group": "content"
+   }
+  ],
+  "scalars": [
+   {
+    "name": "native_ratio",
+    "col": 57,
+    "group": "content"
+   },
+   {
+    "name": "total_source_count",
+    "col": 58,
+    "group": "content"
+   },
+   {
+    "name": "num_nodes",
+    "col": 59,
+    "group": "structure"
+   },
+   {
+    "name": "num_edges",
+    "col": 60,
+    "group": "structure"
+   },
+   {
+    "name": "density",
+    "col": 61,
+    "group": "structure"
+   },
+   {
+    "name": "in_deg_max",
+    "col": 62,
+    "group": "structure"
+   },
+   {
+    "name": "in_deg_avg",
+    "col": 63,
+    "group": "structure"
+   },
+   {
+    "name": "out_deg_max",
+    "col": 64,
+    "group": "structure"
+   },
+   {
+    "name": "out_deg_avg",
+    "col": 65,
+    "group": "structure"
+   },
+   {
+    "name": "num_entry",
+    "col": 66,
+    "group": "structure"
+   },
+   {
+    "name": "num_leaf",
+    "col": 67,
+    "group": "structure"
+   },
+   {
+    "name": "avg_source_sink_depth",
+    "col": 68,
+    "group": "structure"
+   },
+   {
+    "name": "high_indegree_ratio",
+    "col": 69,
+    "group": "structure"
+   },
+   {
+    "name": "path_overlap",
+    "col": 70,
+    "group": "structure"
+   }
+  ],
+  "dim": 71
+ },
+ "n_graphs": 4117,
+ "feature_dim": 71,
+ "label_counts": {
+  "0": 1642,
+  "1": 2475
+ },
+ "seconds": 1.8
+}
